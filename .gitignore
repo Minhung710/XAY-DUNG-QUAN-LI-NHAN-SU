@@ -1,0 +1,21 @@
+# Java
+*.class
+
+# Maven
+target/
+
+# VS Code
+.vscode/
+
+# IntelliJ
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Log
+*.log
+
+# Environment files
+.env
