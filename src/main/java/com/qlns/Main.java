@@ -1,7 +1,7 @@
 
 package com.qlns;
 
-import com.qlns.view.MainFrame;
+import com.qlns.view.LoginFrame;
 
 import javax.swing.SwingUtilities;
 
@@ -11,7 +11,7 @@ public class Main {
 
         SwingUtilities.invokeLater(() -> {
 
-            MainFrame frame = new MainFrame();
+            LoginFrame frame = new LoginFrame();
 
             frame.setVisible(true);
 
